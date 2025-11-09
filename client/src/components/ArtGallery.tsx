@@ -25,18 +25,18 @@ export default function ArtGallery({ images }: ArtGalleryProps) {
           minHeight: '600px',
         }}
       >
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-2 gap-4">
           {images.map((img, i) => (
             <div
               key={i}
-              className="bg-white border-4 border-black rounded-2xl p-4 hover:scale-[1.02] transition-transform cursor-pointer"
+              className="bg-white border-4 border-black rounded-2xl p-3 hover:scale-[1.02] transition-transform cursor-pointer"
               style={{ boxShadow: '5px 5px 0px #ff00ff' }}
               data-testid={`card-artwork-${i}`}
             >
               <img
                 src={img}
                 alt={`Artwork ${i + 1}`}
-                className="w-full h-64 object-cover rounded-xl"
+                className="w-full h-48 object-cover rounded-xl"
                 data-testid={`img-artwork-${i}`}
               />
             </div>
