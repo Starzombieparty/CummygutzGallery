@@ -6,15 +6,27 @@ import GifFrame from '@/components/GifFrame';
 import AboutSection from '@/components/AboutSection';
 import BottomMessage from '@/components/BottomMessage';
 
-import art1 from '@assets/generated_images/Scene_aesthetic_anime_art_fa210400.png';
-import art2 from '@assets/generated_images/Scenecore_character_artwork_3513c277.png';
-import art3 from '@assets/generated_images/Chibi_scene_art_6b8da294.png';
-import art4 from '@assets/generated_images/Colorful_scene_illustration_9ea9c2df.png';
-import art5 from '@assets/generated_images/Emo_scene_character_249f7eb4.png';
-import art6 from '@assets/generated_images/Kawaii_scenecore_art_b5990477.png';
+import art1 from '@assets/Nini and Zack_1762680993417.jpg';
+import art2 from '@assets/me hawaii part ii_1762680993419.jpg';
+import art3 from '@assets/zomb characters ball heads _1762680993419.jpg';
+import art4 from '@assets/Spike smile_1762680993419.jpg';
+import art5 from '@assets/simple Nini_1762680993419.jpg';
+import art6 from '@assets/Sollux two ver._1762680993419.jpg';
+import art7 from '@assets/Zubin_1762680993419.jpg';
+import art8 from '@assets/Spike emoticons_1762680993419.jpg';
+import art9 from '@assets/Spike emoticons red ver._1762680993419.jpg';
+import art10 from '@assets/Sollux fef glasses_1762680993419.jpg';
+import art11 from '@assets/Nini windows paint_1762680993419.jpg';
+import art12 from '@assets/Sollux_1762680993419.jpg';
+import art13 from '@assets/spike blue _1762680993419.jpg';
+import art14 from '@assets/Spike juggalo chibi_1762680993419.jpg';
+import art15 from '@assets/Meat nini_1762680993419.jpg';
+import art16 from '@assets/winter Rox_1762680993419.jpg';
+import art17 from '@assets/Nini on a tablet_1762680993420.jpg';
+import art18 from '@assets/Susan headball_1762680993420.jpg';
 
 export default function Home() {
-  const artworkImages = [art1, art2, art3, art4, art5, art6];
+  const artworkImages = [art1, art2, art3, art4, art5, art6, art7, art8, art9, art10, art11, art12, art13, art14, art15, art16, art17, art18];
 
   return (
     <>
